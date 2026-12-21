@@ -2,6 +2,11 @@
 
 Watch Loklok together with friends — live rooms, synced playback, episodes, subtitles and chat.
 
+## Screenshots
+
+![Watch Together lobby](screenshots/lobby.png)
+![Watch Together room](screenshots/room.png)
+
 ## Download
 
 **Direct download (one tap):**
