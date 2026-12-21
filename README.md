@@ -4,9 +4,10 @@ Watch Loklok together with friends — live rooms, synced playback, episodes, su
 
 ## Download
 
-**[Download Loklok Watch Together v2.0](loklok-watch-together-v2.0.apk)**
+**Direct download (one tap):**
+https://raw.githubusercontent.com/kopyolmao/loklok-mod-releases/main/loklok-watch-together-v2.0.apk
 
-1. Tap the APK link above and download it.
+1. Tap the direct link above and download the APK.
 2. Install it on your Android phone (allow "Install unknown apps" if asked).
 3. Open Loklok and tap **Together** on the home screen or on any show/movie page.
 
