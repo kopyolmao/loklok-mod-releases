@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "2.0",
-  "apkUrl": "https://raw.githubusercontent.com/kopyolmao/loklok-mod-releases/main/loklok-watch-together-v2.0.apk",
-  "sha256": "1a874e224a3b9f929f0ed8f8f3d5f2881d2224d50b1f291b727aa179128319b1",
-  "size": 83030551,
-  "notes": "Revived Watch Together",
+  "versionCode": 3,
+  "versionName": "2.1",
+  "apkUrl": "https://raw.githubusercontent.com/kopyolmao/loklok-mod-releases/main/loklok-watch-together-v2.1.apk",
+  "sha256": "2bdab21a087a484023df8596e7db4e0710318fec9b4232af910c156ea0b9542b",
+  "size": 83034647,
+  "notes": "Revived Watch Together - host/joiner roles, joiner Sync button and timeline markers, host double-tap skip, fullscreen/portrait video aspect and safe-area fixes.",
   "publishedAt": "2026-12-21"
 }
