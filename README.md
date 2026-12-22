@@ -2,6 +2,13 @@
 
 Watch Loklok together with friends — live rooms, synced playback, episodes, subtitles and chat. Works on 32-bit and 64-bit Android phones.
 
+## What's new in v2.5
+
+- Hosts can now remove a specific viewer from the room.
+- Viewers who leave are removed from the member list right away.
+- Faster, more reliable stream and subtitle loading when joining a room that is already playing.
+- Third-party ad networks are blocked inside the app, and subscription promo tiles/popups on the home screen are hidden.
+
 ## What's new in v2.4
 
 - Full native-style player controls: lock, ±10s skip, brightness & volume sliders, fullscreen layout, playback speed, episodes grid, and clarity panel.
@@ -18,7 +25,7 @@ Watch Loklok together with friends — live rooms, synced playback, episodes, su
 ## Download
 
 **Direct download (one tap):**
-https://raw.githubusercontent.com/kopyolmao/loklok-mod-releases/main/loklok-watch-together-v2.4.apk
+https://raw.githubusercontent.com/kopyolmao/loklok-mod-releases/main/loklok-watch-together-v2.5.apk
 
 1. Tap the direct link above and download the APK.
 2. Install it on your Android phone (allow "Install unknown apps" if asked).
