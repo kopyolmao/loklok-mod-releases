@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "2.3",
-  "apkUrl": "https://raw.githubusercontent.com/kopyolmao/loklok-mod-releases/main/loklok-watch-together-v2.3.apk",
-  "sha256": "bf9bc0e9df069eaae26452891f0da000c51362cdd6cbac4c6cd4fbab8f29fe3b",
-  "size": 83063390,
-  "notes": "Revived Watch Together - now works on 32-bit and 64-bit Android phones, and rooms close automatically when the host leaves.",
+  "versionCode": 6,
+  "versionName": "2.4",
+  "apkUrl": "https://raw.githubusercontent.com/kopyolmao/loklok-mod-releases/main/loklok-watch-together-v2.4.apk",
+  "sha256": "471467786ae0ff84e0e6d297f84e522a3d57166a5a9422fc8dfcba0f90d7a3f6",
+  "size": 83104350,
+  "notes": "Revived Watch Together v2.4 - native-style player controls (lock, 10s skip, brightness/volume, fullscreen, speed, episodes, clarity), English subtitles listed and on by default with subtitle settings, automatic subtitle retry and stream recovery, and an in-app update prompt with download progress.",
   "publishedAt": "2026-12-22"
 }
