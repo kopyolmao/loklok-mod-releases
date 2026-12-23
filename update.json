@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "2.6",
-  "apkUrl": "https://raw.githubusercontent.com/kopyolmao/loklok-mod-releases/main/loklok-watch-together-v2.6.apk",
-  "sha256": "b93fbb08b3661bbb3b2e2adc45436fb942f54debf5407ad9997b9efbde532bd2",
-  "size": 83116638,
-  "notes": "Revived Watch Together v2.6 - duplicate packets and retries are acknowledged and ignored safely so chat messages and room actions are not repeated, with more reliable room updates on unstable connections.",
+  "versionCode": 9,
+  "versionName": "2.7",
+  "apkUrl": "https://raw.githubusercontent.com/kopyolmao/loklok-mod-releases/main/loklok-watch-together-v2.7.apk",
+  "sha256": "01b55ecdace1df1e9399130343cec4c504e7c041f39aadc8cc4a2594631c8143",
+  "size": 83120734,
+  "notes": "Revived Watch Together v2.7 - cleaner player icons (padlock, 10-second skip arrows, volume), complete subtitle lists for viewers, automatic playback paused/resumed notices in room chat, and shared profile pictures for room members.",
   "publishedAt": "2026-12-23"
 }
