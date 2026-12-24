@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "2.7",
-  "apkUrl": "https://raw.githubusercontent.com/kopyolmao/loklok-mod-releases/main/loklok-watch-together-v2.7.apk",
-  "sha256": "01b55ecdace1df1e9399130343cec4c504e7c041f39aadc8cc4a2594631c8143",
+  "versionCode": 10,
+  "versionName": "2.8",
+  "apkUrl": "https://raw.githubusercontent.com/kopyolmao/loklok-mod-releases/main/loklok-watch-together-v2.8.apk",
+  "sha256": "d0c25b0f289e3f0958990c579277a55e23f57242bd8b21919279fcdf439e90df",
   "size": 83120734,
-  "notes": "Revived Watch Together v2.7 - cleaner player icons (padlock, 10-second skip arrows, volume), complete subtitle lists for viewers, automatic playback paused/resumed notices in room chat, and shared profile pictures for room members.",
-  "publishedAt": "2026-12-23"
+  "notes": "Revived Watch Together v2.8 - mobile-data support: large room replies are split into MTU-safe chunks and reassembled on the phone, with safer retries and ACK/NACK dedupe so joins and state updates survive 4G without repeating room actions.",
+  "publishedAt": "2026-12-24"
 }
